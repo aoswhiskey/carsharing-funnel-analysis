@@ -1,0 +1,4 @@
+assumed_control_probability,absolute_mde,assumed_treatment_probability,alpha_two_sided,power,participants_per_arm,total_participants,status
+0.5,0.02,0.52,0.05,0.8,9806,19612,illustrative assumptions; not historical cohort estimates
+0.5,0.03,0.53,0.05,0.8,4356,8712,illustrative assumptions; not historical cohort estimates
+0.5,0.05,0.55,0.05,0.8,1565,3130,illustrative assumptions; not historical cohort estimates

@@ -1,0 +1,19 @@
+{
+  "source_file": "data/raw/funnel_source.xlsx",
+  "source_sha256": "6f2a815e8d65818acc327978a48d5c96e4c850ef909949fad28c8e59deda6d97",
+  "source_original_name": "dannye-ce1e2d0f-249c-4782-a612-f0d6eeba56c0.xlsx",
+  "source_sheet": "Данные воронки",
+  "source_range": "A2:H57",
+  "excluded_source_range": "A58:H58 (totals)",
+  "normalized_csv": "data/raw/daily_funnel.csv",
+  "csv_sha256": "ce2f79f340f5e3c5e89edfcdf2c421a26980cab3d3c1ccd330502cd15f4ccc83",
+  "transformations": [
+    "Russian headers mapped to English column names",
+    "DD.MM.YYYY dates parsed to ISO 8601",
+    "Неделя N parsed as integer N",
+    "All six numeric counters preserved"
+  ],
+  "rows": 56,
+  "data_origin": "Workbook supplied with a selection case; production/synthetic status is not documented",
+  "redistribution_terms": "Not specified in the supplied materials; verify before public publication"
+}

@@ -1,0 +1,30 @@
+{
+  "rows": 56,
+  "start_date": "2025-01-06",
+  "end_date": "2025-03-02",
+  "unique_dates": 56,
+  "missing_values": 0,
+  "days_per_week": {
+    "1": 7,
+    "2": 7,
+    "3": 7,
+    "4": 7,
+    "5": 7,
+    "6": 7,
+    "7": 7,
+    "8": 7
+  },
+  "stage_counts_nonincreasing_each_day": true,
+  "monotonicity_note": "Observed diagnostic only; does not establish common users, cohorts or event uniqueness.",
+  "zero_denominator_days": {
+    "installs": 0,
+    "registrations": 0,
+    "searches": 0,
+    "car_views": 0,
+    "bookings": 0
+  },
+  "source_formula_checks": 70,
+  "source_formulas_match": true,
+  "source_cached_values_match": true,
+  "historical_inference": "descriptive aggregates only; no user-level significance tests or binomial intervals"
+}
