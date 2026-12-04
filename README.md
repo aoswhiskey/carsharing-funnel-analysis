@@ -23,7 +23,7 @@
 
 ## Что внутри
 
-- [Ноутбук с расчётами](notebooks/funnel_analysis.ipynb) и [HTML-отчёт](reports/analysis.html).
+- [Ноутбук с расчётами](notebooks/funnel_analysis.ipynb), [PDF-отчёт](reports/analysis.pdf) и [HTML-отчёт](reports/analysis.html).
 - [Исходные данные и описание полей](data/README.md).
 - [План диагностики](docs/diagnostic-plan.md) и [план A/B-теста](docs/experiment-plan.md). Сам тест я не проводил.
 
@@ -41,5 +41,7 @@ python scripts/run_notebook.py
 
 На Linux и macOS окружение активируется командой `source .venv/bin/activate`.
 Проверки: `python -m unittest discover -s tests -v`.
+
+Обновление PDF: [инструкция](docs/pdf-export.md).
 
 Стек: Python, pandas, matplotlib, openpyxl, Jupyter, Excel.
