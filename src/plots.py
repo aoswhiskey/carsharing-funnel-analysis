@@ -1,4 +1,4 @@
-"""Static, Cyrillic-friendly figures for the notebook, README and HTML report."""
+"""Static, Cyrillic-friendly figures for the notebook, README and reports."""
 
 from __future__ import annotations
 
