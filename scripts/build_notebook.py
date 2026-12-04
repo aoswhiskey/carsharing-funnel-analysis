@@ -1,4 +1,4 @@
-"""Build the narrative notebook. Execution is handled by run_notebook.py."""
+"""Создаёт ноутбук. Для выполнения нужен run_notebook.py."""
 
 from pathlib import Path
 import textwrap

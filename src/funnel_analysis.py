@@ -1,4 +1,4 @@
-"""Data validation, descriptive summaries and illustrative experiment planning.
+"""Проверка данных, сводные таблицы и расчёт выборки для примера A/B-теста.
 
 Historical counts have no user identifiers. Ratios here are NOT verified cohort
 conversion probabilities. No historical binomial tests or intervals are computed.
@@ -38,7 +38,7 @@ def safe_ratio(numerator, denominator):
 
 
 def validate_daily(frame: pd.DataFrame) -> pd.DataFrame:
-    """Validate the daily-panel contract; never silently fill or drop records."""
+    """Проверяет дневную таблицу без заполнения пропусков и удаления строк."""
     if list(frame.columns) != DAILY_COLUMNS:
         raise ValueError(f"Expected columns in order: {DAILY_COLUMNS}")
     if frame.empty:
@@ -68,7 +68,7 @@ def validate_daily(frame: pd.DataFrame) -> pd.DataFrame:
 
 
 def read_source(path: Path) -> pd.DataFrame:
-    """Read only source rows A2:H57; exclude the totals/formula row."""
+    """Читает A2:H57 без строки итогов."""
     workbook = load_workbook(path, data_only=True, read_only=True)
     try:
         sheet = workbook["Данные воронки"]
@@ -142,7 +142,7 @@ def volume_comparison(periods: pd.DataFrame) -> pd.DataFrame:
 
 
 def reconcile_workbook(path: Path, daily: pd.DataFrame) -> pd.DataFrame:
-    """Check every original formula/cached result against independent Python sums.
+    """Сверяет формулы и сохранённые значения с отдельным расчётом Python.
 
     Formula text is verified, not evaluated by openpyxl. This is NOT a native
     Excel recalculation test. Snapshot caches are compared to fresh arithmetic.
@@ -195,7 +195,7 @@ def quality_summary(daily: pd.DataFrame, reconciliation: pd.DataFrame) -> dict:
 
 
 def sample_size_per_arm(p0: float, mde: float, alpha: float = .05, power: float = .8) -> int:
-    """Illustrative equal-arm two-sided normal approximation, NOT data inference.
+    """Считает размер двух равных групп через нормальное приближение.
 
     Independent Bernoulli user outcomes; pooled variance under H0 and unpooled
     under H1. MDE is a planning alternative, not a rollout/CI threshold.

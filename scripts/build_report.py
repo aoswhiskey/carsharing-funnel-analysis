@@ -1,4 +1,4 @@
-"""Build the short report from saved funnel calculations."""
+"""Создаёт PDF по сохранённым расчётам воронки."""
 import csv
 from pathlib import Path
 from report_pdf import Report, plot, number, ACCENT, GREY, PALE
